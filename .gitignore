@@ -1,0 +1,7 @@
+*.pdf
+__pycache__/
+*.py[cod]
+**/agent/
+**/ai/
+.env
+env.test
